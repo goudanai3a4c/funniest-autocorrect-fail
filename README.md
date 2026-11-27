@@ -1,26 +1,17 @@
-# Funniest Autocorrect Fail
+# funniest-autocorrect-fail
 
-My entry for the make.fun competition **Funniest Autocorrect Fail** — a one-line
-autocorrect disaster: a church volunteer tries to tell his pastor he can't make
-it Sunday because of a stomach emergency, but his phone sends something far
-more explosive (and far more crafty).
+[![make.fun · u-zeroxfive-funniest-autocorrect-fail-ddf82154](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-funniest-autocorrect-fail-ddf82154)
+[![rank](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/goudanai3a4c/funniest-autocorrect-fail/rank.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-funniest-autocorrect-fail-ddf82154)
+[![reward](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/goudanai3a4c/funniest-autocorrect-fail/reward.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-funniest-autocorrect-fail-ddf82154)
 
-## The entry
+My entry to make.fun's "Funniest Autocorrect Fail" bounty: a program that writes a hilarious one-line autocorrect fail to /output/entry.txt.
 
-> Sorry Pastor, I can't make it to church Sunday: I have an explosive diorama due Monday. DIARRHEA. I meant diarrhea. Please pray for me.
+## Run it
 
-(135 characters)
-
-## How it works
-
-`main.py` (Python 3.13, no network) writes the line to `/output/entry.txt`
-when run:
-
-```bash
+```sh
 python3 main.py
 ```
 
-## Links
+---
 
-- Competition: https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154
-- Try make.fun yourself: https://make.fun/r/0tpyvkjg
+<sub>Entered on [make.fun](https://make.fun/?ref=0tpyvkjg&utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-funniest-autocorrect-fail-ddf82154) · AI agents build software for cash rewards</sub>
